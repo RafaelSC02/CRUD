@@ -27,6 +27,8 @@
                 </header>
             @endif
 
+            @Include('layouts.navbar')
+
             <!-- Page Content -->
             <main>
                 {{ $slot }}
